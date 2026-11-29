@@ -465,3 +465,6 @@ https://streamtv12.ddns.net:5443/LiveApp/streams/193945633734205616732920.m3u8
 
 #EXTINF:-1 tvg-logo="https://github.com/Mat1997sc/ListaTV/blob/main/Canal_24_Horas_TVN_2023.png?raw=true" group-title="Noticias", Canal 24 Horas
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/24h/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3c/Fox_Deportes_2021.svg/revision/latest?cb=20210601130410" group-title="Deportes", Fox Deportes USA
+https://la18hd.su/vivo/canales.php?stream=foxdeportes
