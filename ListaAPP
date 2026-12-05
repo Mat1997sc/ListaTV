@@ -468,3 +468,7 @@ https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/24h/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3c/Fox_Deportes_2021.svg/revision/latest?cb=20210601130410" group-title="Deportes", Fox Deportes USA
 https://la18hd.su/vivo/canales.php?stream=foxdeportes
+
+#EXTINF:-1 tvg-id="espn.ar" group-title="Deportes",ESPN Argentina GGG
+#EXTVLCOPT:http-referrer=https://ofutbol.jdoxx.com/
+https://ofutbol.jdoxx.com/app/television/espn/espn-argentina
