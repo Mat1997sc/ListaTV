@@ -473,3 +473,6 @@ https://la18hd.su/vivo/canales.php?stream=foxdeportes
 #EXTVLCOPT:http-referrer=https://deportes.ksdjugfssddeports.com/
 https://embed.ksdjugfssddeports.com/embed/espnar.php
 
+#EXTINF:-1 tvg-logo="" group-title="DRM", Dsports Full HD
+#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/
+https://streamtp99a.sbs/return/drm-dsports-fullHD-recomendado.html
