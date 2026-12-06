@@ -194,7 +194,7 @@ https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8
 https://tvsen6.aynaott.com/foxnews/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0c/FOX_Sports_logo.svg" group-title="Deportes",Fox Sports
-http://138.59.227.20:8000/play/a085/index.m3u8
+https://streamx723.sbs/global1.php?channel=fox1ar
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c3/FRANCE_24_ESPA%C3%91OL_2018.png/revision/latest/scale-to-width-down/1000?cb=20210513022734&path-prefix=es" group-title="Noticias",France 24
 https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
