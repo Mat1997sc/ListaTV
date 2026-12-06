@@ -472,3 +472,7 @@ https://la18hd.su/vivo/canales.php?stream=foxdeportes
 #EXTINF:-1 tvg-id="espn.ar" group-title="Deportes",ESPN Argentina GGG
 #EXTVLCOPT:http-referrer=https://ofutbol.jdoxx.com/
 https://ofutbol.jdoxx.com/app/television/espn/espn-argentina
+
+#EXTINF:-1 tvg-id="espnar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/60/ESPN_logos.png" group-title="Deportes",ESPN ARGENTINA (JW)
+#EXTVLCOPT:http-referrer=https://embed.ksdjugfssddeports.com/
+https://embed.ksdjugfssddeports.com/embed2/espnar.php
